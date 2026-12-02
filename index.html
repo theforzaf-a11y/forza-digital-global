@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Forza Digital helps creators plan, design, and market digital products with AI-powered tools.">
+<meta name="theme-color" content="#172b4d">
+<title>Forza Digital | Create Digital Products. Build Income Opportunities.</title>
+<style>
+:root{--navy:#172b4d;--blue:#285a9f;--orange:#ff9862;--ink:#243047;--muted:#68758a;--bg:#f4f6fb;--line:#e5eaf2;--green:#187b57}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}
+.hero{background:linear-gradient(135deg,#172b4d,#294f83 65%,#3b6996);color:#fff;padding:22px 0 82px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.07em;font-size:.95rem;text-decoration:none}
+.mark{width:42px;height:42px;border-radius:13px;background:var(--orange);display:grid;place-items:center;color:var(--navy);font-weight:950;font-size:1.35rem}
+.nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.nav a{font-size:.86rem;color:#e4ebf7;text-decoration:none;font-weight:650}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding-top:64px}
+.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;color:#ffd6c2;font-weight:850}
+h1{font-size:clamp(2.35rem,5vw,4.2rem);line-height:1.06;margin:14px 0 18px;letter-spacing:-.045em}
+.lead{font-size:1.08rem;color:#e4ebf7;max-width:650px;margin:0}.hero-tagline{margin-top:20px;color:#ffd6c2;font-weight:800}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.pill{font-size:.78rem;padding:7px 12px;border-radius:99px;background:#ffffff1c;border:1px solid #ffffff35}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:25px;padding:27px}.hero-card .big{font-size:3.4rem;line-height:1}
+.hero-card h3{margin:14px 0 5px;font-size:1.35rem}.hero-card p,.hero-card li{color:#e4ebf7}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:12px;padding:13px 19px;font-weight:800;cursor:pointer;font-size:.94rem}
+.primary{background:var(--orange);color:var(--navy)}.secondary{background:#edf3fb;color:var(--navy);border:1px solid #dce6f3}.outline{background:transparent;color:#fff;border:1px solid #ffffff70}
+.wa-btn{background:#187b57;color:#fff;border:1px solid #126746}
+.wa-float{position:fixed;right:20px;bottom:22px;z-index:1000;display:flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#187b57;color:#fff;text-decoration:none;font-weight:850;box-shadow:0 8px 24px #102b2340;border:2px solid #fff}
+.wa-float:hover{filter:brightness(1.06);transform:translateY(-2px)}
+main{margin-top:-43px;position:relative}section{margin:30px 0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 16px 45px #172b4d12}
+.section-head{max-width:760px;margin-bottom:20px}.eyebrow-dark{font-size:.73rem;text-transform:uppercase;letter-spacing:.15em;color:var(--blue);font-weight:850}
+.free-label{font-size:1.02rem;font-weight:950;letter-spacing:.10em;color:var(--green);margin-bottom:8px}
+.free-prefix{font-weight:950;font-size:1.08em;color:var(--green);letter-spacing:.025em}
+h2{font-size:clamp(1.45rem,3vw,1.9rem);line-height:1.2;margin:5px 0 10px;color:var(--navy);letter-spacing:-.025em}
+h3{color:var(--navy)}.muted,.section-intro{color:var(--muted)}.section-intro{margin:0}
+.mission{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.mission-copy p{color:var(--muted)}
+.mission-list{display:grid;gap:10px}.mission-item{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 15px;font-weight:800;color:var(--navy);display:flex;gap:10px}
+.mission-item span:first-child{color:#e87943}.disclaimer{font-size:.82rem;color:var(--muted);margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:22px 0}
+.tile{border:1px solid var(--line);border-radius:16px;padding:19px;background:#fbfcff}.tile .ico{font-size:1.6rem}
+.tile h3{font-size:1rem;margin:8px 0 5px}.tile p{font-size:.9rem;color:var(--muted);margin:0}
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px;margin-top:22px}
+.product{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff;display:flex;flex-direction:column}
+.product .product-icon{font-size:2rem}.product h3{font-size:1.13rem;margin:8px 0 5px}
+.product p,.product li{font-size:.91rem;color:var(--muted)}.product p{margin:0 0 12px}
+.price-row{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin:8px 0 12px}
+.price{font-size:1.75rem;font-weight:900;color:var(--green)}.old-price{color:#8a94a5;text-decoration:line-through;font-size:.9rem}
+ .product ul{padding-left:19px;margin:0 0 16px}.product .btn{margin-top:auto;align-self:flex-start}
+.license-chooser{background:linear-gradient(145deg,#f1f6fd,#fff);border:1px solid #dce6f3;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.license-chooser h3{font-size:1.16rem;margin:0;color:var(--navy)}
+.license-chooser>p{font-size:.9rem;color:var(--muted);margin:0}
+.license-option{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.license-option strong{display:flex;justify-content:space-between;gap:10px;color:var(--navy);font-size:.92rem}
+.license-option span{font-size:.82rem;color:var(--muted);display:block;margin-top:5px;line-height:1.5}
+.license-option.featured{border-color:#f2b18c;background:#fffaf6}
+.comparison{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;overflow:hidden}
+.comparison h3{margin:0 0 5px;color:var(--navy)}
+.comparison>p{margin:0 0 15px;color:var(--muted);font-size:.9rem}
+.comparison-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.comparison table{width:100%;border-collapse:collapse;min-width:650px;font-size:.88rem}
+.comparison th,.comparison td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.comparison th:first-child,.comparison td:first-child{text-align:left;width:48%}
+.comparison thead th{background:#f3f6fb;color:var(--navy);font-weight:850}
+.comparison tbody tr:last-child td{border-bottom:0}
+.comparison .yes{color:#18845d;font-weight:900}.comparison .no{color:#8a94a5}
+.comparison-note{margin-top:14px!important;padding:12px 14px;background:#f0f7ff;border-left:3px solid var(--blue);border-radius:9px;color:#42536c!important;font-size:.84rem!important}
+.bundle{background:linear-gradient(135deg,#fff7f1,#fff);border:1px solid #ffe0ce;border-radius:20px;padding:24px;margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.bundle h3{margin:0 0 5px}.bundle p{margin:0;color:var(--muted);font-size:.91rem}.bundle-price{font-size:2rem;font-weight:900;color:var(--green);white-space:nowrap}
+.bonus{font-size:.86rem;color:var(--muted);margin-top:8px}
+.bundle-bonus{font-size:.9rem;font-weight:900;color:#172b4d;letter-spacing:.015em;text-transform:uppercase}
+.founding{background:linear-gradient(135deg,#172b4d,#285a9f);color:#fff;border-radius:22px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+.founding h2{color:#fff;margin-top:0}.founding p{color:#e4ebf7;margin:0}.founding .label{color:#ffd6c2;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:850}
+.founding .number{font-size:2.4rem;font-weight:950;color:var(--orange);white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;counter-reset:step}
+.step{padding:18px;border-radius:15px;background:#fff;border:1px solid var(--line)}
+.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#eaf1fb;color:var(--blue);font-weight:900;margin-bottom:10px}
+.step strong{color:var(--navy)}.step p{font-size:.88rem;color:var(--muted);margin:5px 0 0}
+.license{background:#f0f7ff;border-left:4px solid var(--blue);padding:17px 19px;border-radius:11px;color:#42536c;font-size:.9rem}
+.donate{background:linear-gradient(135deg,#fff7f1,#fff);border:1px solid #ffe0ce}.donate .btn{background:var(--green);color:#fff}
+.payment-box{background:#fff;border:1px dashed #d7dfeb;border-radius:14px;padding:17px;margin-top:17px}
+.payment-box p{margin:5px 0;color:var(--muted);font-size:.9rem}
+.payment-placeholder{font-size:.86rem;color:#8b5b37;background:#fff5eb;padding:11px 13px;border-radius:9px;margin-top:12px}
+.faq details{background:#fff;border:1px solid var(--line);padding:15px 18px;border-radius:13px;margin:10px 0}
+.faq summary{font-weight:750;cursor:pointer;color:var(--navy)}.faq p{color:var(--muted);margin-bottom:0}
+.cta-bottom{background:#eaf1fb;border-radius:20px;padding:25px;text-align:center}.cta-bottom p{color:var(--muted);max-width:650px;margin:0 auto}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 0 42px}
+@media(max-width:800px){.nav{display:none}.hero-grid{grid-template-columns:1fr;padding-top:45px}.hero-card{display:none}.mission{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.founding{grid-template-columns:1fr}.founding .number{font-size:2rem}}
+@media(max-width:560px){.grid,.product-grid,.steps{grid-template-columns:1fr}.panel{padding:21px}.bundle{grid-template-columns:1fr}.actions .btn{width:100%}.product .btn{width:100%}}
+
+.social-section{padding:58px 0}
+.social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.social-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:9px}
+.social-icon{width:54px;height:54px;border-radius:16px;background:#eef3fb;display:grid;place-items:center;font-size:1.7rem}
+.social-card h3{margin:3px 0 0;color:var(--navy);font-size:1.05rem}
+.social-card p{margin:0;color:var(--muted);font-size:.9rem}
+.social-card .btn{margin-top:7px;min-width:150px}
+.social-note{text-align:center;color:var(--muted);font-size:.88rem;margin:18px auto 0;max-width:650px}
+@media(max-width:700px){.social-grid{grid-template-columns:1fr}.social-card{padding:20px}}
+
+</style>
+</head>
+<body>
+<header class="hero" id="beranda"><div class="wrap">
+ <div class="topbar">
+  <a class="brand" href="#beranda"><span class="mark">F</span><span>FORZA DIGITAL</span></a>
+  <nav class="nav"><a href="#gratis">Free Products</a><a href="#premium">Premium Products</a><a href="#cara-kerja">How It Works</a><a href="#donasi">Support Us</a></nav>
+ </div>
+ <div class="hero-grid"><div>
+  <div class="eyebrow">SHARING KNOWLEDGE · EMPOWERING FREEDOM</div>
+  <h1>Free eBooks.<br>Knowledge for Everyone.</h1>
+  <p class="lead">Discover and enjoy free digital eBooks from Forza Digital. Read online, download available titles, and use the knowledge in the way that works best for you. No purchase, registration, promotion, or donation is required.</p>
+  <div class="hero-tagline">Forza Digital Free eBook Initiative</div>
+  <div class="pills"><span class="pill">AI prompt-powered tools</span><span class="pill">Practical digital products</span><span class="pill">Start with simple steps</span></div>
+  <div class="actions"><a class="btn primary" href="#premium">Explore Creator Tools</a><a class="btn outline" href="#gratis">Lihat Free Products</a><a class="btn wa-btn" href="https://wa.me/6289673478796?text=Hello%20Forza%20Digital%2C%20I%27m%20interested%20in%20Forza%20eBook%20Studio%20and%20the%20Creator%20Bundle.%20Please%20send%20me%20more%20information%20about%20the%20features%2C%20bonus%2C%20delivery%2C%20and%20how%20to%20purchase.%20Thank%20you." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div>
+ </div><div class="hero-card"><div class="big">🚀</div><h3>Knowledge Should Be Shared.</h3><p>We believe useful knowledge should be accessible and freely shared.</p><ul><li>Explore free digital eBooks</li><li>Read and learn at your own pace</li><li>Support future free publications if you wish</li></ul></div></div>
+</div></header>
+<main class="wrap">
+<section class="panel mission" id="misi"><div class="mission-copy">
+ <div class="eyebrow-dark">FORZA DIGITAL FREE eBOOK INITIATIVE</div><h2>Sharing Knowledge. Empowering Freedom. Creating Opportunities.</h2>
+ <p>Our mission is to make useful knowledge accessible by sharing free digital eBooks that people can enjoy, keep, and share. We welcome everyone to make their own choices about how they use the knowledge and materials, subject to applicable rights in any third-party content.</p>
+ <p class="disclaimer">Sales and income are not guaranteed. Individual results depend on product quality, market demand, marketing strategy, consistency, and other factors.</p>
+</div><div class="mission-list">
+ <div class="mission-item"><span>✦</span><span>Make useful knowledge accessible</span></div>
+ <div class="mission-item"><span>✦</span><span>Share learning resources freely</span></div>
+ <div class="mission-item"><span>✦</span><span>Keep creating more free eBooks</span></div>
+</div></section>
+
+<section id="gratis"><div class="section-head"><div class="eyebrow-dark free-label">FREE RESOURCES</div>
+ <h2>Explore Our Free eBook Collection</h2>
+ <p class="section-intro">Enjoy free digital eBooks from Forza Digital. Access is open: no purchase, subscription, promotion, or donation is required. New titles may be added to this collection over time.</p></div>
+ <div class="grid">
+  <article class="tile"><div class="ico">📖</div><h3>Free Digital eBooks</h3><p>Explore practical ideas, learning resources, and interactive reading experiences.</p></article>
+  <article class="tile"><div class="ico">🌱</div><h3>Open Access</h3><p>Enjoy the available eBooks freely, without any obligation to purchase or contribute.</p></article>
+  <article class="tile"><div class="ico">🤝</div><h3>Share the Knowledge</h3><p>Share useful resources with others and help good ideas reach more people.</p></article>
+ </div>
+ <div class="panel">
+  <h3 style="margin-top:0"><span class="free-prefix">FREE</span> — Question Bank &amp; Quiz Library</h3>
+  <p class="muted">Choose an available question bank or quiz to access. Each link should lead to the corresponding published product file.</p>
+  <!-- GANTI href dengan URL atau nama file bank soal yang sudah diunggah. -->
+  <div class="actions"><a class="btn primary" href="bank-soal-gratis.html" download>⬇ ACCESS FREE QUESTION BANKS</a><a class="btn secondary" href="#lisensi">Read the License Terms</a></div>
+  <div class="license" style="margin-top:18px"><strong>Note:</strong> Before publishing, make sure this download link points to an available free question-bank file.</div>
+ </div>
+ <div class="panel" style="margin-top:18px">
+  <h3 style="margin-top:0"><span class="free-prefix">FREE eBOOK</span> — The Lonely Era</h3>
+  <p class="muted"><strong>How to Build a Circle You Actually Belong To.</strong> Explore this interactive eBook online. It is freely accessible and does not require a purchase or donation.</p>
+  <div class="actions"><a class="btn primary" href="https://forza-free-ebook-the-lonely-era.vercel.app/" target="_blank" rel="noopener">↗ READ THE LONELY ERA ONLINE</a></div>
+  <div class="license" style="margin-top:18px"><strong>More free eBooks are on the way.</strong> This collection will grow as new titles are published.</div>
+ </div>
+</section>
+
+<section id="premium"><div class="section-head"><div class="eyebrow-dark">Premium Creator Tools</div>
+ <h2>Tools to Create Your Own Digital Products</h2>
+ <p class="section-intro">Use our prompt generator to give AI clearer, more structured instructions. Always review, verify, and adapt AI-generated content before publishing or selling it.</p></div>
+ <div class="product-grid">
+  <article class="product"><div class="product-icon">📖</div><h3>Forza eBook Studio — Interactive eBook Prompt Toolkit</h3><p>Create structured, engaging interactive eBooks with the help of AI. Forza eBook Studio is a prompt-based toolkit designed to guide your workflow from planning and writing to generating a standalone HTML eBook.</p>
+   <div class="price-row"><span class="price">US$29</span><span class="old-price">US$49</span><span class="muted">one-time purchase · launch offer</span></div>
+   <ul><li>Plan your eBook structure and chapter content</li><li>Choose audience, tone, language, and content depth</li><li>Build interactive learning features and reader experiences</li><li>Generate a ready-to-use master prompt for your AI assistant</li></ul><a class="btn primary" href="#pembelian">Get Forza eBook Studio</a>
+  </article>
+  <aside class="license-chooser" aria-label="License overview">
+   <div class="eyebrow-dark">CHOOSE THE RIGHT LICENSE</div>
+   <h3>One toolkit. Three ways to create.</h3>
+   <p>Every package lets you create original eBooks and sell your finished work to the public. Choose a higher tier when you need more tools or client-service rights.</p>
+   <div class="license-option"><strong><span>eBook Studio</span><span>US$29</span></strong><span>Create eBooks for your own projects and sell your finished eBooks to your audience.</span></div>
+   <div class="license-option featured"><strong><span>Creator Bundle</span><span>US$39</span></strong><span>Everything in eBook Studio, plus the Multi-Language Landing Page Generator to present and market your products.</span></div>
+   <div class="license-option"><strong><span>Business Bundle</span><span>US$79</span></strong><span>Everything in Creator Bundle, plus commercial rights to create deliverables and provide eBook/landing-page services for paying clients.</span></div>
+  </aside>
+ </div>
+ <div class="bundle"><div><div class="eyebrow-dark">BEST VALUE · CREATOR BUNDLE</div><h3>TWO GENERATORS. ONE CREATOR BUNDLE.</h3>
+  <p>Get Forza eBook Studio plus the Multi-Language Landing Page Generator to help create your digital product and prepare a landing page to present it to your audience.</p>
+  <div class="bonus bundle-bonus">BONUS INCLUDED: MULTI-LANGUAGE LANDING PAGE GENERATOR</div></div>
+  <div><div class="bundle-price">US$39</div><div class="old-price">US$49 eBook Studio regular price</div><a class="btn primary" href="#pembelian">Get the Creator Bundle</a></div>
+ </div>
+ <div class="bundle" style="margin-top:14px;background:linear-gradient(135deg,#eef3fb,#fff);border-color:#dce6f3">
+  <div><div class="eyebrow-dark">FOR GROWING CREATORS · BUSINESS BUNDLE</div><h3>BUILD YOUR DIGITAL PRODUCT BUSINESS.</h3>
+   <p>Get the complete Creator Bundle, plus an extended commercial-use license designed for customers who plan to use the tools in a broader business or client-service workflow.</p>
+   <div class="bonus bundle-bonus">INCLUDES: eBOOK STUDIO + MULTI-LANGUAGE LANDING PAGE GENERATOR + EXTENDED COMMERCIAL-USE LICENSE</div>
+   <p class="disclaimer">Business Bundle includes client-service rights for completed eBooks and landing pages. The underlying prompt toolkit and generator files may not be resold, shared, sublicensed, or redistributed. See the package comparison and written license terms.</p>
+  </div>
+  <div><div class="bundle-price">US$79</div><div class="muted" style="font-size:.85rem">One-time purchase</div><a class="btn primary" href="#pembelian">Explore Business Bundle</a></div>
+ </div>
+ <div class="comparison" id="license-comparison">
+  <h3>Compare Package Features &amp; License Rights</h3>
+  <p>See exactly what is included in each one-time purchase before choosing your package.</p>
+  <div class="comparison-scroll" role="region" aria-label="Package comparison table" tabindex="0">
+   <table>
+    <thead><tr><th>Features &amp; usage rights</th><th>eBook Studio<br>US$29</th><th>Creator Bundle<br>US$39</th><th>Business Bundle<br>US$79</th></tr></thead>
+    <tbody>
+     <tr><td>Create your own interactive eBooks</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+     <tr><td>Sell your finished eBooks to the public</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+     <tr><td>Use finished products in your own business</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+     <tr><td>Multi-Language Landing Page Generator</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+     <tr><td>Create eBooks or landing pages for paying clients</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+     <tr><td>Offer paid eBook / landing-page creation services</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+     <tr><td>Use the tools in a broader business or team workflow</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+     <tr><td>Resell, share, or redistribute the Forza Studio toolkit or generator files</td><td class="no">Not permitted</td><td class="no">Not permitted</td><td class="no">Not permitted</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="comparison-note"><strong>Important:</strong> The right to sell your finished eBooks or other original end products does not include the right to resell, share, sublicense, or redistribute the underlying Forza Digital prompt toolkit, templates, or generator files. Business Bundle client-service rights apply to completed client deliverables, not to transferring the underlying tools.</p>
+ </div>
+<p class="disclaimer">All prices are shown in US dollars (USD). The US$29 eBook Studio launch offer is a one-time purchase (regular price US$49). The US$39 Creator Bundle includes eBook Studio and the Multi-Language Landing Page Generator bonus. The US$79 Business Bundle includes both tools plus an extended commercial-use license, subject to the written license terms supplied before purchase. All packages permit sales of original finished end products; only Business Bundle includes paid client-service rights. Product access and delivery details will be confirmed before purchase.</p>
+ <div class="license" style="margin-top:16px"><strong>Questions before you buy?</strong> Contact us on WhatsApp for more information about features, how the toolkit works, included bonuses, and ordering. <div class="actions"><a class="btn wa-btn" href="https://wa.me/6289673478796?text=Hello%20Forza%20Digital%2C%20I%27m%20interested%20in%20Forza%20eBook%20Studio%20and%20the%20Creator%20Bundle.%20Please%20send%20me%20more%20information%20about%20the%20features%2C%20bonus%2C%20delivery%2C%20and%20how%20to%20purchase.%20Thank%20you." target="_blank" rel="noopener">💬 Ask Us on WhatsApp</a></div></div>
+</section>
+
+<section class="founding" id="founding"><div><div class="label">Limited Launch Program</div><h2>Become a Forza Digital Founding Customer</h2>
+ <p>The first 30 customers can access introductory pricing, receive the multilingual Landing Page Generator bonus, and share feedback that helps shape future Forza Digital tools.</p>
+ <p class="disclaimer" style="color:#dce6f3">Available while the first 30 founding-customer spots remain. Final product and delivery details will be confirmed at checkout.</p>
+</div><div class="number">30<br><span style="font-size:.9rem;color:#e4ebf7;font-weight:700">FOUNDING CUSTOMERS</span></div></section>
+
+<section id="cara-kerja"><div class="section-head"><div class="eyebrow-dark">From Idea to Opportunity</div><h2>From Idea to Digital Product</h2>
+ <p class="section-intro">Four practical steps you can develop at your own pace and adapt to your market.</p></div>
+ <div class="steps"><div class="step"><strong>Create</strong><p>Create digital content and products with AI.</p></div><div class="step"><strong>Design</strong><p>Design your visuals, posters, and promotional materials.</p></div><div class="step"><strong>Sell</strong><p>Market through social media, marketplaces, or your own channels.</p></div><div class="step"><strong>Grow</strong><p>Learn from market feedback and improve your products.</p></div></div>
+</section>
+
+<section id="lisensi"><div class="section-head"><div class="eyebrow-dark">Usage & Resell Policy</div><h2>Usage and Resale Policy</h2>
+ <p class="section-intro">Please understand your rights and responsibilities before using or reselling Forza Digital materials.</p></div>
+ <div class="license"><ul style="margin:0;padding-left:20px">
+  <li>Certain free materials may be used and resold in their original form only when the specific material expressly permits it. Forza Digital branding must remain intact.</li>
+  <li>If a material is edited, expanded, or adapted, remove Forza Digital’s identity, name, and logo from the modified version. Do not present a modified version as an original or official Forza Digital product.</li>
+  <li>The person making modifications is responsible for the accuracy, quality, and compliance of the modified version.</li>
+  <li>Third-party materials remain subject to their original owners’ rights and licenses.</li>
+  <li>Resale rights apply only to materials owned by Forza Digital or lawfully licensed for resale. Check the terms for each product.</li>
+ </ul></div>
+</section>
+
+<section id="pembelian" class="panel"><div class="section-head"><div class="eyebrow-dark">Order & Payment</div><h2>How to Purchase</h2>
+ <p class="section-intro">For the initial launch, orders will be handled manually. Payment instructions and delivery details will be provided directly after you contact Forza Digital.</p></div>
+ <div class="steps"><div class="step"><strong>Choose your product</strong><p>Choose the creator tool or bundle you would like to purchase.</p></div><div class="step"><strong>Complete payment</strong><p>Follow the payment instructions provided by our team.</p></div><div class="step"><strong>Confirm your order</strong><p>Send your payment confirmation through the designated contact channel.</p></div><div class="step"><strong>Receive your product</strong><p>After payment is verified, your product and access instructions will be delivered.</p></div></div>
+ <div class="payment-box"><strong>Payment Information</strong><p>Payment options and instructions will be shared during the ordering process.</p>
+  <div class="payment-placeholder">Checkout and payment links are not yet configured. Contact Forza Digital to arrange your purchase.</div>
+  <!-- Tambahkan nama bank, nama pemilik, nomor rekening, serta tautan formulir/WhatsApp pemesanan setelah diputuskan. -->
+ </div>
+ <div class="actions"><a class="btn primary" href="#kontak">Ask How to Order</a></div>
+</section>
+
+<section class="panel donate" id="donasi"><div class="eyebrow-dark">Support Our Mission</div><h2>Support the Forza Digital Mission</h2>
+ <p class="muted">If a free eBook has been useful to you and you would like to help us create more, you are welcome to make a voluntary contribution. This is simply an invitation to support the mission; donations are never required to read, access, or download any free resource.</p>
+ <div class="payment-box"><strong>Donation Information</strong><p>Donations will be directed to a separate account designated for receiving voluntary contributions.</p>
+  <div class="payment-placeholder">Donation payment details will be published once they have been finalized.</div>
+  <!-- Add donation payment details here, keeping them separate from sales payment details. -->
+ </div>
+ <p class="disclaimer">Your support helps sustain this work. No financial return or commercial benefit is promised in exchange for a donation.</p>
+</section>
+
+
+<section class="social-section" id="connect">
+ <div class="wrap">
+  <div class="section-head" style="text-align:center">
+   <div class="eyebrow-dark">CONNECT WITH FORZA MIND</div>
+   <h2>Connect with the Forza Community</h2>
+   <p style="color:var(--muted);max-width:680px;margin:0 auto">Follow us for inspiration, AI tips, digital product tutorials, and business insights.</p>
+  </div>
+  <div class="social-grid">
+   <div class="social-card">
+    <div class="social-icon" aria-hidden="true">📸</div>
+    <h3>Instagram</h3>
+    <p>@theforzamind</p>
+    <a class="btn outline" href="https://www.instagram.com/theforzamind/" target="_blank" rel="noopener noreferrer">Follow on Instagram ↗</a>
+   </div>
+   <div class="social-card">
+    <div class="social-icon" aria-hidden="true">🎵</div>
+    <h3>TikTok</h3>
+    <p>@theforzamind</p>
+    <a class="btn outline" href="https://www.tiktok.com/@theforzamind" target="_blank" rel="noopener noreferrer">Follow on TikTok ↗</a>
+   </div>
+   <div class="social-card">
+    <div class="social-icon" aria-hidden="true">▶️</div>
+    <h3>YouTube</h3>
+    <p>Forza Mind</p>
+    <a class="btn outline" href="https://youtube.com/@theforzamind" target="_blank" rel="noopener noreferrer">Subscribe on YouTube ↗</a>
+   </div>
+  </div>
+  <p class="social-note">Connect with Forza Mind to learn and grow together. Following our social accounts is not required to access free resources.</p>
+ </div>
+</section>
+
+<section class="faq" id="faq"><div class="section-head"><div class="eyebrow-dark">FAQ</div><h2>Frequently Asked Questions</h2></div>
+ <details><summary>Are the free eBooks really free?</summary><p>Yes. eBooks marked as free can be accessed without payment. No purchase, subscription, promotion, or donation is required.</p></details>
+ <details><summary>Do I have to promote Forza Digital or buy a premium product?</summary><p>No. You are free to enjoy the available eBooks without joining a program, promoting Forza Digital, or purchasing anything.</p></details>
+ <details><summary>May I share or resell a free eBook?</summary><p>Please check the rights notice supplied with the specific eBook. Forza Digital can authorize use of materials it owns, while third-party content remains subject to its original rights and licenses.</p></details>
+ <details><summary>Does the Prompt Generator guarantee perfect AI results?</summary><p>The Prompt Generator helps you give AI more structured instructions. AI-generated content still needs to be reviewed, edited, and adapted to your audience and quality standards.</p></details>
+ <details><summary>Will I earn income or daily cash flow?</summary><p>No income is guaranteed. Sales depend on your effort, product quality, market demand, pricing, marketing strategy, consistency, and other factors. Consistent sales activity may create opportunities, but results vary.</p></details>
+ <details><summary>How will I receive my purchase?</summary><p>During the initial launch, orders are verified manually. Once confirmed, your product or access link will be sent through the agreed contact channel.</p></details>
+ <details><summary>Do I need to install the HTML file?</summary><p>No special installation is needed. HTML files can generally be opened in a modern browser. Some features may require an internet connection or work differently depending on your device and browser.</p></details>
+</section>
+
+<section class="cta-bottom" id="kontak"><h2>Knowledge Is Better When Shared</h2>
+ <p>Explore our free eBooks, share useful knowledge, and help us keep creating more learning resources. If you wish, you can also discover Forza Digital premium creator tools.</p>
+ <div class="actions" style="justify-content:center"><a class="btn primary" href="#gratis">Explore Free Products</a><a class="btn secondary" href="#premium">Explore Creator Tools</a></div>
+ <div class="actions" style="justify-content:center"><a class="btn wa-btn" href="https://wa.me/6289673478796?text=Hello%20Forza%20Digital%2C%20I%27m%20interested%20in%20Forza%20eBook%20Studio%20and%20the%20Creator%20Bundle.%20Please%20send%20me%20more%20information%20about%20the%20features%2C%20bonus%2C%20delivery%2C%20and%20how%20to%20purchase.%20Thank%20you." target="_blank" rel="noopener">💬 Contact Us on WhatsApp</a></div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Forza Digital · A part of The Forza Creative.<br>
+ Create Products. Make Sales. Build Daily Cash Flow Opportunities.<br><span>Sales and income are not guaranteed.</span></div></footer>
+<a class="wa-float" href="https://wa.me/6289673478796?text=Hello%20Forza%20Digital%2C%20I%27m%20interested%20in%20Forza%20eBook%20Studio%20and%20the%20Creator%20Bundle.%20Please%20send%20me%20more%20information%20about%20the%20features%2C%20bonus%2C%20delivery%2C%20and%20how%20to%20purchase.%20Thank%20you." target="_blank" rel="noopener" aria-label="Chat with Forza Digital on WhatsApp">💬 <span>Chat on WhatsApp</span></a>
+</body></html>
